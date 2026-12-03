@@ -85,7 +85,7 @@
         };
     in
       {default = ops;}
-      // pkgs.lib.optionalAttrs pkgs.stdenv.isLinux {
+      // pkgs.lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
         # Web UI, registry, runner API.
         image-app = pkgs.dockerTools.buildImage {
           name = "ops-app";
